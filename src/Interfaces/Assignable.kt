@@ -1,6 +1,6 @@
 package Interfaces
 
-import Developer
+import Models.Developer
 
 interface Assignable {
     fun assignTo(developer: Developer)

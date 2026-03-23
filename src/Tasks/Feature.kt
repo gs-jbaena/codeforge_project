@@ -1,15 +1,18 @@
-import Enums.Priority
+package Tasks
 
-class Bug(
+import Enums.Priority
+import Models.Task
+
+class Feature(
     id: Int,
     title: String,
     shortDescription: String,
     priority: Priority,
-    val reproductionSteps: String,
-    val severity: String
+    val userStory: String,
+    val estimatedPoints: Int
 ) : Task(id, title, shortDescription, priority) {
 
     override fun description(): String {
-        return "Bug [$severity]: $shortDescription | Steps: $reproductionSteps"
+        return "Feature ($estimatedPoints pts): $shortDescription | $userStory"
     }
 }

@@ -1,5 +1,12 @@
+package Manager
+
 import Enums.Priority
 import Enums.Status
+import Models.Developer
+import Models.Task
+import Tasks.Bug
+import Tasks.Feature
+import Tasks.Improvement
 
 class ProjectManager(val projectName: String) {
 
@@ -39,7 +46,7 @@ class ProjectManager(val projectName: String) {
     fun changeStatus(taskId: Int, newStatus: Status) {
         tasks.find { it.id == taskId }?.let {
             it.status = newStatus
-        } ?: println("Task not found")
+        } ?: println("Models.Task not found")
     }
 
     // Higher-order functions
